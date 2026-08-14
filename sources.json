@@ -1,0 +1,32 @@
+{
+  "paper": {
+    "title": "Covariance Volume Maximization for Embodied Latent Exploration in Deep Reinforcement Learning",
+    "openreview_id": "nfxxgHgWiL",
+    "openreview_url": "https://openreview.net/forum?id=nfxxgHgWiL",
+    "pdf_url": "https://openreview.net/pdf/87d27cedb83bdbc3c0600a8ce854349b6808455b.pdf",
+    "authors": [
+      "Yiming Wang",
+      "Yiheng Zhang",
+      "Kaiyan Zhao",
+      "Xingjie Zuo",
+      "Xingyu Liu",
+      "Xuetao Li",
+      "Furui Liu",
+      "Bo An",
+      "Leong Hou U"
+    ],
+    "publication_record_url": "https://personal.ntu.edu.sg/boan/publications.html"
+  },
+  "retrieved_at_utc": "2026-08-14T00:00:00Z",
+  "source_access": {
+    "paper_metadata": "confirmed from the OpenReview-indexed paper record and an author publication record",
+    "pdf": "linked but not vendored; the public endpoint returned a browser-verification response during this audit",
+    "unverified_mirrors_used": false
+  },
+  "external_companion": {
+    "repository": "https://huggingface.co/spaces/DineshAI/nfxxgHgWiL",
+    "commit": "eddc623e838c8d80f5ef4105a1be930b7a9fd0af",
+    "role": "separate reproduction logbook; not canonical evidence for this repository"
+  },
+  "official_implementation": null
+}

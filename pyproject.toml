@@ -1,7 +1,11 @@
 [project]
-name = "icml26-repro-nfxxgHgWiL-cvm-logdet-reward"
+name = "icml26-covariance-volume-maximization"
 version = "0.1.0"
 requires-python = ">=3.11,<3.13"
-dependencies = ["numpy", "scipy"]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
 [tool.pytest.ini_options]
 pythonpath = ["repro/src"]

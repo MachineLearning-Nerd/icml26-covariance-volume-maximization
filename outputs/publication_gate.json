@@ -1,0 +1,31 @@
+{
+  "publication_gate_passed": true,
+  "repository": "icml26-covariance-volume-maximization",
+  "paper": "nfxxgHgWiL",
+  "checks": {
+    "repository_name": true,
+    "paper_record": true,
+    "mechanism_summary": true,
+    "independent_verifier": true,
+    "claim_boundaries": true,
+    "publication_docs": true,
+    "citation_and_thanks": true,
+    "branch_normalization": true,
+    "no_top_level_trackio": true,
+    "no_hygiene_hits": true
+  },
+  "source_checks": {
+    "paper_id": true,
+    "paper_title": true,
+    "authors_present": true,
+    "primary_urls": true,
+    "no_unverified_mirror": true
+  },
+  "hygiene_hits": {},
+  "claim_statuses": {
+    "claim1": "VERIFIED_MECHANISM_ONLY",
+    "claim2": "NOT_REPRODUCED",
+    "claim3": "NOT_REPRODUCED",
+    "claim4": "NOT_REPRODUCED"
+  }
+}

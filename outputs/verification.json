@@ -1,0 +1,12 @@
+{
+  "seed": 92,
+  "cases": 20,
+  "max_error": 2.3314683517128287e-15,
+  "mean_error": 9.131584377541912e-16,
+  "ema_breaks": 20,
+  "checks": {
+    "identity_error_below_1e-10": true,
+    "ema_negative_control_breaks": true
+  },
+  "all_checks_pass": true
+}
